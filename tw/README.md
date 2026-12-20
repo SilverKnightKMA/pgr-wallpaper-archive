@@ -1,12 +1,199 @@
 # TW Server — PGR Wallpaper Archive
 
-> Total: 287 wallpapers
+> Total: 298 wallpapers
 
 [Back to Main](https://github.com/SilverKnightKMA/pgr-wallpaper-archive)
 
 [View & Filter on GitHub Pages](https://pgr-wallpapers.tungvuthanh.com/?server=tw)
 
 ## Gallery
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/5b6i063r4i38eousmy-179756772378601.%E7%9B%97%E6%A2%A6%E8%A1%8C%E8%80%85.jpg" width="200" alt="5b6i063r4i38eousmy-179756772378601.盗梦行者.jpg" title="5b6i063r4i38eousmy-179756772378601.盗梦行者.jpg"> <strong>5b6i063r4i38eousmy-179756772378601.盗梦行者.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-18 11:21:50
+- **Downloaded Date:** 2026-12-20T04:31:10Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.36 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/5b6i063r4i38eousmy-179756772378601.%E7%9B%97%E6%A2%A6%E8%A1%8C%E8%80%85.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797523200000/5b6i063r4i38eousmy-179756772378601.盗梦行者.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/88to66262s0miprhzk-179756769943110.%E8%A5%BF%E6%96%B9%E9%85%92%E5%90%A7%E5%AF%BB%E7%8C%AB%E6%A1%88.jpg" width="200" alt="88to66262s0miprhzk-179756769943110.西方酒吧寻猫案.jpg" title="88to66262s0miprhzk-179756769943110.西方酒吧寻猫案.jpg"> <strong>88to66262s0miprhzk-179756769943110.西方酒吧寻猫案.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-18 11:19:47
+- **Downloaded Date:** 2026-12-20T04:31:10Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.04 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/88to66262s0miprhzk-179756769943110.%E8%A5%BF%E6%96%B9%E9%85%92%E5%90%A7%E5%AF%BB%E7%8C%AB%E6%A1%88.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797523200000/88to66262s0miprhzk-179756769943110.西方酒吧寻猫案.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/v87jpjpix9ogkallkq-179756757813311.%E5%8D%A1%E4%BF%84%E6%96%AF2160%EF%BC%9A%E6%97%B6%E9%97%B4%E6%BC%AB%E6%B8%B8.jpg" width="200" alt="v87jpjpix9ogkallkq-179756757813311.卡俄斯2160：时间漫游.jpg" title="v87jpjpix9ogkallkq-179756757813311.卡俄斯2160：时间漫游.jpg"> <strong>v87jpjpix9ogkallkq-179756757813311.卡俄斯2160：时间漫游.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-18 11:19:19
+- **Downloaded Date:** 2026-12-20T04:31:10Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.69 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/v87jpjpix9ogkallkq-179756757813311.%E5%8D%A1%E4%BF%84%E6%96%AF2160%EF%BC%9A%E6%97%B6%E9%97%B4%E6%BC%AB%E6%B8%B8.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797523200000/v87jpjpix9ogkallkq-179756757813311.卡俄斯2160：时间漫游.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/zw3t2u8rdhmulbqwvp-179756754966303.%E5%B0%91%E5%A5%B3%E4%BB%AC%E7%9A%84%E5%A5%87%E5%B9%BB%E6%BC%82%E6%B5%81.jpg" width="200" alt="zw3t2u8rdhmulbqwvp-179756754966303.少女们的奇幻漂流.jpg" title="zw3t2u8rdhmulbqwvp-179756754966303.少女们的奇幻漂流.jpg"> <strong>zw3t2u8rdhmulbqwvp-179756754966303.少女们的奇幻漂流.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-18 11:18:54
+- **Downloaded Date:** 2026-12-20T04:31:10Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.69 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/zw3t2u8rdhmulbqwvp-179756754966303.%E5%B0%91%E5%A5%B3%E4%BB%AC%E7%9A%84%E5%A5%87%E5%B9%BB%E6%BC%82%E6%B5%81.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797523200000/zw3t2u8rdhmulbqwvp-179756754966303.少女们的奇幻漂流.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/g3ngs8wu788lzi4786-179756752479405.%E7%8B%82%E9%87%8E%E5%A4%B1%E9%80%9F.jpg" width="200" alt="g3ngs8wu788lzi4786-179756752479405.狂野失速.jpg" title="g3ngs8wu788lzi4786-179756752479405.狂野失速.jpg"> <strong>g3ngs8wu788lzi4786-179756752479405.狂野失速.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-18 11:18:28
+- **Downloaded Date:** 2026-12-20T04:31:10Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.38 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/g3ngs8wu788lzi4786-179756752479405.%E7%8B%82%E9%87%8E%E5%A4%B1%E9%80%9F.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797523200000/g3ngs8wu788lzi4786-179756752479405.狂野失速.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/0h9gfmkwen25c2pac0-179756749923308.%E8%89%BA%E6%9C%AF%E9%A6%86%E5%A5%87%E5%A6%99%E5%A4%9C.jpg" width="200" alt="0h9gfmkwen25c2pac0-179756749923308.艺术馆奇妙夜.jpg" title="0h9gfmkwen25c2pac0-179756749923308.艺术馆奇妙夜.jpg"> <strong>0h9gfmkwen25c2pac0-179756749923308.艺术馆奇妙夜.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-18 11:17:54
+- **Downloaded Date:** 2026-12-20T04:31:10Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.96 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/0h9gfmkwen25c2pac0-179756749923308.%E8%89%BA%E6%9C%AF%E9%A6%86%E5%A5%87%E5%A6%99%E5%A4%9C.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797523200000/0h9gfmkwen25c2pac0-179756749923308.艺术馆奇妙夜.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/xhr29ufltgd4polld7-179756746308107.%E6%9C%80%E6%96%B0.jpg" width="200" alt="xhr29ufltgd4polld7-179756746308107.最新.jpg" title="xhr29ufltgd4polld7-179756746308107.最新.jpg"> <strong>xhr29ufltgd4polld7-179756746308107.最新.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-18 11:17:26
+- **Downloaded Date:** 2026-12-20T04:31:10Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.83 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/xhr29ufltgd4polld7-179756746308107.%E6%9C%80%E6%96%B0.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797523200000/xhr29ufltgd4polld7-179756746308107.最新.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/hjci63ncbbtw7m98az-179756743495202.%E8%8C%B6%E4%BC%9A%E5%B0%91%E5%A5%B3.jpg" width="200" alt="hjci63ncbbtw7m98az-179756743495202.茶会少女.jpg" title="hjci63ncbbtw7m98az-179756743495202.茶会少女.jpg"> <strong>hjci63ncbbtw7m98az-179756743495202.茶会少女.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-18 11:16:46
+- **Downloaded Date:** 2026-12-20T04:31:10Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.06 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/hjci63ncbbtw7m98az-179756743495202.%E8%8C%B6%E4%BC%9A%E5%B0%91%E5%A5%B3.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797523200000/hjci63ncbbtw7m98az-179756743495202.茶会少女.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/zzjrsmu7nc8tat713c-179756738219909.%E5%B0%8F%E4%BA%BA%E5%9B%BD%E5%A5%87%E9%81%87%E8%AE%B0.jpg" width="200" alt="zzjrsmu7nc8tat713c-179756738219909.小人国奇遇记.jpg" title="zzjrsmu7nc8tat713c-179756738219909.小人国奇遇记.jpg"> <strong>zzjrsmu7nc8tat713c-179756738219909.小人国奇遇记.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-18 11:15:57
+- **Downloaded Date:** 2026-12-20T04:31:10Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.43 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/zzjrsmu7nc8tat713c-179756738219909.%E5%B0%8F%E4%BA%BA%E5%9B%BD%E5%A5%87%E9%81%87%E8%AE%B0.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797523200000/zzjrsmu7nc8tat713c-179756738219909.小人国奇遇记.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/7r6v7ejzfgmeylnuaa-179756734634704.%E6%B3%A2%E8%B0%B1%E4%B9%8B%E5%BF%83.jpg" width="200" alt="7r6v7ejzfgmeylnuaa-179756734634704.波谱之心.jpg" title="7r6v7ejzfgmeylnuaa-179756734634704.波谱之心.jpg"> <strong>7r6v7ejzfgmeylnuaa-179756734634704.波谱之心.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-18 11:15:26
+- **Downloaded Date:** 2026-12-20T04:31:10Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.02 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/7r6v7ejzfgmeylnuaa-179756734634704.%E6%B3%A2%E8%B0%B1%E4%B9%8B%E5%BF%83.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797523200000/7r6v7ejzfgmeylnuaa-179756734634704.波谱之心.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/33xi0vn9prfb07jfj3-179756731558506.%E9%AA%87%E5%AE%A2%E7%8E%8B%E5%9B%BD.jpg" width="200" alt="33xi0vn9prfb07jfj3-179756731558506.骇客王国.jpg" title="33xi0vn9prfb07jfj3-179756731558506.骇客王国.jpg"> <strong>33xi0vn9prfb07jfj3-179756731558506.骇客王国.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-18 11:14:24
+- **Downloaded Date:** 2026-12-20T04:31:10Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.96 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/33xi0vn9prfb07jfj3-179756731558506.%E9%AA%87%E5%AE%A2%E7%8E%8B%E5%9B%BD.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797523200000/33xi0vn9prfb07jfj3-179756731558506.骇客王国.jpg">Original</a>
+
+</details>
 
 <details>
 <summary>
