@@ -2,9 +2,9 @@
 
 Automated repository to archive high-quality wallpapers from Punishing: Gray Raven.
 
-[![Workflow](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/actions/workflows/downloader.yml/badge.svg)](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/actions/workflows/downloader.yml) ![Total](https://img.shields.io/badge/Total-3137-blue) ![Desktop](https://img.shields.io/badge/Desktop-3035-informational) ![Mobile](https://img.shields.io/badge/Mobile-102-informational) ![Size](https://img.shields.io/badge/Size-22.10%20GB-green) ![Failed](https://img.shields.io/badge/Failed-0-brightgreen)
+[![Workflow](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/actions/workflows/downloader.yml/badge.svg)](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/actions/workflows/downloader.yml) ![Total](https://img.shields.io/badge/Total-3181-blue) ![Desktop](https://img.shields.io/badge/Desktop-3079-informational) ![Mobile](https://img.shields.io/badge/Mobile-102-informational) ![Size](https://img.shields.io/badge/Size-22.18%20GB-green) ![Failed](https://img.shields.io/badge/Failed-0-brightgreen)
 
-> **Last Archive Update:** 2026-11-13T06:04:36Z
+> **Last Archive Update:** 2026-12-20T04:31:10Z
 
 [Browse & Filter Wallpapers on Web](https://pgr-wallpapers.tungvuthanh.com/)
 
@@ -14,9 +14,9 @@ Automated repository to archive high-quality wallpapers from Punishing: Gray Rav
 
 | What you get | Files | Size | Download |
 |---|---|---|---|
-| `desktop/` only | 3035 | 21.90 GB | [⬇ desktop.zip](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/archive/refs/heads/desktop.zip) |
+| `desktop/` only | 3079 | 21.99 GB | [⬇ desktop.zip](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/archive/refs/heads/desktop.zip) |
 | `mobile/` only | 102 | 197.39 MB | [⬇ mobile.zip](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/archive/refs/heads/mobile.zip) |
-| everything (desktop + mobile) | 3137 | 22.10 GB | [⬇ wallpapers.zip](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/archive/refs/heads/wallpapers.zip) |
+| everything (desktop + mobile) | 3181 | 22.18 GB | [⬇ wallpapers.zip](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/archive/refs/heads/wallpapers.zip) |
 
 Incremental updates are also published as [Releases](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/releases).
 
@@ -38,12 +38,12 @@ Full API reference — query params, responses, and errors — lives in the [wor
 
 | Server | Total | Desktop | Mobile | Success | Failed | Last Updated |
 |--------|-------|---------|--------|---------|--------|--------------|
-| [CN Server](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/tree/preview/cn) | 986 | 912 | 74 | 986 | 0 | 2026-09-30T09:52:17Z |
+| [CN Server](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/tree/preview/cn) | 997 | 923 | 74 | 997 | 0 | 2026-12-18T07:55:25Z |
 | [JP Server](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/tree/preview/jp) | 776 | 769 | 7 | 776 | 0 | 2026-11-12T07:58:11Z |
-| [Global Server](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/tree/preview/global) | 444 | 427 | 17 | 444 | 0 | 2026-11-10T08:22:12Z |
-| [TW Server](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/tree/preview/tw) | 287 | 284 | 3 | 287 | 0 | 2026-11-11T04:00:00Z |
-| [KR Server](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/tree/preview/kr) | 631 | 630 | 1 | 631 | 0 | 2026-11-11T10:36:33Z |
-| [Recovered (pre-2026)](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/tree/preview/recovered) | 13 | 13 | 0 | 13 | 0 | 2026-11-13T06:04:36Z |
+| [Global Server](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/tree/preview/global) | 455 | 438 | 17 | 455 | 0 | 2026-12-18T09:31:13Z |
+| [TW Server](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/tree/preview/tw) | 298 | 295 | 3 | 298 | 0 | 2026-12-18T11:21:50Z |
+| [KR Server](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/tree/preview/kr) | 642 | 641 | 1 | 642 | 0 | 2026-12-18T12:00:00Z |
+| [Recovered (pre-2026)](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/tree/preview/recovered) | 13 | 13 | 0 | 13 | 0 | 2026-12-20T04:31:10Z |
 
 ---
 
@@ -53,6 +53,65 @@ Full API reference — query params, responses, and errors — lives in the [wor
 
 <table>
   <tr>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/jnjgagtzbsc24fhp2a-179758053205601.%E7%9B%97%E6%A2%A6%E8%A1%8C%E8%80%85.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/jnjgagtzbsc24fhp2a-179758053205601.%E7%9B%97%E6%A2%A6%E8%A1%8C%E8%80%85.jpg" width="100%" alt="jnjgagtzbsc24fhp2a-179758053205601.盗梦行者.jpg" title="jnjgagtzbsc24fhp2a-179758053205601.盗梦行者.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/a5kjttpezstp4oynih-179758051882202.%E8%8C%B6%E4%BC%9A%E5%B0%91%E5%A5%B3.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/a5kjttpezstp4oynih-179758051882202.%E8%8C%B6%E4%BC%9A%E5%B0%91%E5%A5%B3.jpg" width="100%" alt="a5kjttpezstp4oynih-179758051882202.茶会少女.jpg" title="a5kjttpezstp4oynih-179758051882202.茶会少女.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/49sq1m1uo0cyrjcgp7-179758050415203.%E5%B0%91%E5%A5%B3%E4%BB%AC%E7%9A%84%E5%A5%87%E5%B9%BB%E6%BC%82%E6%B5%81.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/49sq1m1uo0cyrjcgp7-179758050415203.%E5%B0%91%E5%A5%B3%E4%BB%AC%E7%9A%84%E5%A5%87%E5%B9%BB%E6%BC%82%E6%B5%81.jpg" width="100%" alt="49sq1m1uo0cyrjcgp7-179758050415203.少女们的奇幻漂流.jpg" title="49sq1m1uo0cyrjcgp7-179758050415203.少女们的奇幻漂流.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/1s5gvw6xp2iu53k4fo-179758049280104.%E6%B3%A2%E8%B0%B1%E4%B9%8B%E5%BF%83.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/1s5gvw6xp2iu53k4fo-179758049280104.%E6%B3%A2%E8%B0%B1%E4%B9%8B%E5%BF%83.jpg" width="100%" alt="1s5gvw6xp2iu53k4fo-179758049280104.波谱之心.jpg" title="1s5gvw6xp2iu53k4fo-179758049280104.波谱之心.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/a46bs5q7k0n5hir4hi-179758048099205.%E7%8B%82%E9%87%8E%E5%A4%B1%E9%80%9F.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/a46bs5q7k0n5hir4hi-179758048099205.%E7%8B%82%E9%87%8E%E5%A4%B1%E9%80%9F.jpg" width="100%" alt="a46bs5q7k0n5hir4hi-179758048099205.狂野失速.jpg" title="a46bs5q7k0n5hir4hi-179758048099205.狂野失速.jpg">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/mxnuuihlq22okiarb0-179758046981106.%E9%AA%87%E5%AE%A2%E7%8E%8B%E5%9B%BD.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/mxnuuihlq22okiarb0-179758046981106.%E9%AA%87%E5%AE%A2%E7%8E%8B%E5%9B%BD.jpg" width="100%" alt="mxnuuihlq22okiarb0-179758046981106.骇客王国.jpg" title="mxnuuihlq22okiarb0-179758046981106.骇客王国.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/q0bj0cqnsh65hxra6p-179758045598507%201214%E6%9C%80%E6%96%B0%E7%89%88.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/q0bj0cqnsh65hxra6p-179758045598507%201214%E6%9C%80%E6%96%B0%E7%89%88.jpg" width="100%" alt="q0bj0cqnsh65hxra6p-179758045598507 1214最新版.jpg" title="q0bj0cqnsh65hxra6p-179758045598507 1214最新版.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/4mn72tltxr2r7t5xin-179758044353408.%E8%89%BA%E6%9C%AF%E9%A6%86%E5%A5%87%E5%A6%99%E5%A4%9C.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/4mn72tltxr2r7t5xin-179758044353408.%E8%89%BA%E6%9C%AF%E9%A6%86%E5%A5%87%E5%A6%99%E5%A4%9C.jpg" width="100%" alt="4mn72tltxr2r7t5xin-179758044353408.艺术馆奇妙夜.jpg" title="4mn72tltxr2r7t5xin-179758044353408.艺术馆奇妙夜.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/g1kpeul3bp0ml3eyz1-179758042625409.%E5%B0%8F%E4%BA%BA%E5%9B%BD%E5%A5%87%E9%81%87%E8%AE%B0.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/g1kpeul3bp0ml3eyz1-179758042625409.%E5%B0%8F%E4%BA%BA%E5%9B%BD%E5%A5%87%E9%81%87%E8%AE%B0.jpg" width="100%" alt="g1kpeul3bp0ml3eyz1-179758042625409.小人国奇遇记.jpg" title="g1kpeul3bp0ml3eyz1-179758042625409.小人国奇遇记.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/qdvsso7b47cjbw5tqg-179758040360310.%E8%A5%BF%E6%96%B9%E9%85%92%E5%90%A7%E5%AF%BB%E7%8C%AB%E6%A1%88.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/qdvsso7b47cjbw5tqg-179758040360310.%E8%A5%BF%E6%96%B9%E9%85%92%E5%90%A7%E5%AF%BB%E7%8C%AB%E6%A1%88.jpg" width="100%" alt="qdvsso7b47cjbw5tqg-179758040360310.西方酒吧寻猫案.jpg" title="qdvsso7b47cjbw5tqg-179758040360310.西方酒吧寻猫案.jpg">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/emddtcsmim7yhnffcq-179758038659111.%E5%8D%A1%E4%BF%84%E6%96%AF2160%EF%BC%9A%E6%97%B6%E9%97%B4%E6%BC%AB%E6%B8%B8.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/emddtcsmim7yhnffcq-179758038659111.%E5%8D%A1%E4%BF%84%E6%96%AF2160%EF%BC%9A%E6%97%B6%E9%97%B4%E6%BC%AB%E6%B8%B8.jpg" width="100%" alt="emddtcsmim7yhnffcq-179758038659111.卡俄斯2160：时间漫游.jpg" title="emddtcsmim7yhnffcq-179758038659111.卡俄斯2160：时间漫游.jpg">
+      </a>
+    </td>
     <td width="20%" align="center" valign="middle">
       <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/1xiveo5fbb7jzt2puv-17907619445411.%E8%81%94%E5%8A%A8kv.png">
         <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/1xiveo5fbb7jzt2puv-17907619445411.%E8%81%94%E5%8A%A8kv.jpg" width="100%" alt="1xiveo5fbb7jzt2puv-17907619445411.联动kv.png" title="1xiveo5fbb7jzt2puv-17907619445411.联动kv.png">
@@ -71,65 +130,6 @@ Full API reference — query params, responses, and errors — lives in the [wor
     <td width="20%" align="center" valign="middle">
       <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/8f97xz7u6muu3csnon-179076183124101.png">
         <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/8f97xz7u6muu3csnon-179076183124101.jpg" width="100%" alt="8f97xz7u6muu3csnon-179076183124101.png" title="8f97xz7u6muu3csnon-179076183124101.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/b4ffbkju63rrwjrxa2-179076181690402.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/b4ffbkju63rrwjrxa2-179076181690402.jpg" width="100%" alt="b4ffbkju63rrwjrxa2-179076181690402.png" title="b4ffbkju63rrwjrxa2-179076181690402.png">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/p0ms582x750fdrcldh-179076180183503.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/p0ms582x750fdrcldh-179076180183503.jpg" width="100%" alt="p0ms582x750fdrcldh-179076180183503.png" title="p0ms582x750fdrcldh-179076180183503.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/f0mc9ajbgoiuyo77dq-179076178418504.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/f0mc9ajbgoiuyo77dq-179076178418504.jpg" width="100%" alt="f0mc9ajbgoiuyo77dq-179076178418504.png" title="f0mc9ajbgoiuyo77dq-179076178418504.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/7812bsxaqolb8zi6lj-179076177044805.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/7812bsxaqolb8zi6lj-179076177044805.jpg" width="100%" alt="7812bsxaqolb8zi6lj-179076177044805.png" title="7812bsxaqolb8zi6lj-179076177044805.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/l067ljtjdamy5l8uso-179076173101106.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/l067ljtjdamy5l8uso-179076173101106.jpg" width="100%" alt="l067ljtjdamy5l8uso-179076173101106.png" title="l067ljtjdamy5l8uso-179076173101106.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/8j7vmj8qlg0wfj2ovr-179076171436807.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/8j7vmj8qlg0wfj2ovr-179076171436807.jpg" width="100%" alt="8j7vmj8qlg0wfj2ovr-179076171436807.png" title="8j7vmj8qlg0wfj2ovr-179076171436807.png">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/jmojti55uilwnws69v-179076169978108.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/jmojti55uilwnws69v-179076169978108.jpg" width="100%" alt="jmojti55uilwnws69v-179076169978108.png" title="jmojti55uilwnws69v-179076169978108.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/y9b8ahsp9ndbwhardw-179076168731209.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/y9b8ahsp9ndbwhardw-179076168731209.jpg" width="100%" alt="y9b8ahsp9ndbwhardw-179076168731209.png" title="y9b8ahsp9ndbwhardw-179076168731209.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/01.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/01.jpg" width="100%" alt="01.png" title="01.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/02.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/02.jpg" width="100%" alt="02.png" title="02.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/03.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/03.jpg" width="100%" alt="03.png" title="03.png">
       </a>
     </td>
   </tr>
@@ -226,6 +226,65 @@ Full API reference — query params, responses, and errors — lives in the [wor
 <table>
   <tr>
     <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/x22x5vswwqtyobq6e9-179758627790311.%E5%8D%A1%E4%BF%84%E6%96%AF2160%EF%BC%9A%E6%97%B6%E9%97%B4%E6%BC%AB%E6%B8%B8.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/x22x5vswwqtyobq6e9-179758627790311.%E5%8D%A1%E4%BF%84%E6%96%AF2160%EF%BC%9A%E6%97%B6%E9%97%B4%E6%BC%AB%E6%B8%B8.jpg" width="100%" alt="x22x5vswwqtyobq6e9-179758627790311.卡俄斯2160：时间漫游.jpg" title="x22x5vswwqtyobq6e9-179758627790311.卡俄斯2160：时间漫游.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/alyfo07islmaxxfadm-179758616259010.%E8%A5%BF%E6%96%B9%E9%85%92%E5%90%A7%E5%AF%BB%E7%8C%AB%E6%A1%88.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/alyfo07islmaxxfadm-179758616259010.%E8%A5%BF%E6%96%B9%E9%85%92%E5%90%A7%E5%AF%BB%E7%8C%AB%E6%A1%88.jpg" width="100%" alt="alyfo07islmaxxfadm-179758616259010.西方酒吧寻猫案.jpg" title="alyfo07islmaxxfadm-179758616259010.西方酒吧寻猫案.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/rx6a5qs7kmj97tff4h-179758595383209.%E5%B0%8F%E4%BA%BA%E5%9B%BD%E5%A5%87%E9%81%87%E8%AE%B0.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/rx6a5qs7kmj97tff4h-179758595383209.%E5%B0%8F%E4%BA%BA%E5%9B%BD%E5%A5%87%E9%81%87%E8%AE%B0.jpg" width="100%" alt="rx6a5qs7kmj97tff4h-179758595383209.小人国奇遇记.jpg" title="rx6a5qs7kmj97tff4h-179758595383209.小人国奇遇记.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/hh03f3ssxrmj7peb54-179758589114508.%E8%89%BA%E6%9C%AF%E9%A6%86%E5%A5%87%E5%A6%99%E5%A4%9C.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/hh03f3ssxrmj7peb54-179758589114508.%E8%89%BA%E6%9C%AF%E9%A6%86%E5%A5%87%E5%A6%99%E5%A4%9C.jpg" width="100%" alt="hh03f3ssxrmj7peb54-179758589114508.艺术馆奇妙夜.jpg" title="hh03f3ssxrmj7peb54-179758589114508.艺术馆奇妙夜.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/p1hmi9xrnnig332j2n-179758582548507.%E6%9C%80%E6%96%B0.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/p1hmi9xrnnig332j2n-179758582548507.%E6%9C%80%E6%96%B0.jpg" width="100%" alt="p1hmi9xrnnig332j2n-179758582548507.最新.jpg" title="p1hmi9xrnnig332j2n-179758582548507.最新.jpg">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/0yggq07f0o8g0l9mef-179758580518206.%E9%AA%87%E5%AE%A2%E7%8E%8B%E5%9B%BD.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/0yggq07f0o8g0l9mef-179758580518206.%E9%AA%87%E5%AE%A2%E7%8E%8B%E5%9B%BD.jpg" width="100%" alt="0yggq07f0o8g0l9mef-179758580518206.骇客王国.jpg" title="0yggq07f0o8g0l9mef-179758580518206.骇客王国.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/igjaehc8cpfddkfnko-179758578971505.%E7%8B%82%E9%87%8E%E5%A4%B1%E9%80%9F.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/igjaehc8cpfddkfnko-179758578971505.%E7%8B%82%E9%87%8E%E5%A4%B1%E9%80%9F.jpg" width="100%" alt="igjaehc8cpfddkfnko-179758578971505.狂野失速.jpg" title="igjaehc8cpfddkfnko-179758578971505.狂野失速.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/owe8qzy79ruf3u6xqj-179758555210904.%E6%B3%A2%E8%B0%B1%E4%B9%8B%E5%BF%83.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/owe8qzy79ruf3u6xqj-179758555210904.%E6%B3%A2%E8%B0%B1%E4%B9%8B%E5%BF%83.jpg" width="100%" alt="owe8qzy79ruf3u6xqj-179758555210904.波谱之心.jpg" title="owe8qzy79ruf3u6xqj-179758555210904.波谱之心.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/sbe43t56z0gj3olplv-179758553591803.%E5%B0%91%E5%A5%B3%E4%BB%AC%E7%9A%84%E5%A5%87%E5%B9%BB%E6%BC%82%E6%B5%81.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/sbe43t56z0gj3olplv-179758553591803.%E5%B0%91%E5%A5%B3%E4%BB%AC%E7%9A%84%E5%A5%87%E5%B9%BB%E6%BC%82%E6%B5%81.jpg" width="100%" alt="sbe43t56z0gj3olplv-179758553591803.少女们的奇幻漂流.jpg" title="sbe43t56z0gj3olplv-179758553591803.少女们的奇幻漂流.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/ipyfo4v672amkkdbuu-179758551667602.%E8%8C%B6%E4%BC%9A%E5%B0%91%E5%A5%B3.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/ipyfo4v672amkkdbuu-179758551667602.%E8%8C%B6%E4%BC%9A%E5%B0%91%E5%A5%B3.jpg" width="100%" alt="ipyfo4v672amkkdbuu-179758551667602.茶会少女.jpg" title="ipyfo4v672amkkdbuu-179758551667602.茶会少女.jpg">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/xgl1lsldyru72dli1q-179758549876501.%E7%9B%97%E6%A2%A6%E8%A1%8C%E8%80%85.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/xgl1lsldyru72dli1q-179758549876501.%E7%9B%97%E6%A2%A6%E8%A1%8C%E8%80%85.jpg" width="100%" alt="xgl1lsldyru72dli1q-179758549876501.盗梦行者.jpg" title="xgl1lsldyru72dli1q-179758549876501.盗梦行者.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
       <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/hoorytnfirr42ypowo-179429902996909.jpg">
         <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/hoorytnfirr42ypowo-179429902996909.jpg" width="100%" alt="hoorytnfirr42ypowo-179429902996909.jpg" title="hoorytnfirr42ypowo-179429902996909.jpg">
       </a>
@@ -245,65 +304,6 @@ Full API reference — query params, responses, and errors — lives in the [wor
         <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/vqrxhyaiibigyybdp5-179429889283806.jpg" width="100%" alt="vqrxhyaiibigyybdp5-179429889283806.jpg" title="vqrxhyaiibigyybdp5-179429889283806.jpg">
       </a>
     </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/reiejhy824cx9gghuz-179429885850405.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/reiejhy824cx9gghuz-179429885850405.jpg" width="100%" alt="reiejhy824cx9gghuz-179429885850405.jpg" title="reiejhy824cx9gghuz-179429885850405.jpg">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/l6zzh3b57d4ecvm3fs-179429884264404.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/l6zzh3b57d4ecvm3fs-179429884264404.jpg" width="100%" alt="l6zzh3b57d4ecvm3fs-179429884264404.jpg" title="l6zzh3b57d4ecvm3fs-179429884264404.jpg">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/jgkm98wy906ugq7xdf-179429881791803.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/jgkm98wy906ugq7xdf-179429881791803.jpg" width="100%" alt="jgkm98wy906ugq7xdf-179429881791803.jpg" title="jgkm98wy906ugq7xdf-179429881791803.jpg">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/vyu73ustlexl0y83bo-179429862055102.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/vyu73ustlexl0y83bo-179429862055102.jpg" width="100%" alt="vyu73ustlexl0y83bo-179429862055102.jpg" title="vyu73ustlexl0y83bo-179429862055102.jpg">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/6r0p7vn3y3123xuuvb-179429860082301.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/6r0p7vn3y3123xuuvb-179429860082301.jpg" width="100%" alt="6r0p7vn3y3123xuuvb-179429860082301.jpg" title="6r0p7vn3y3123xuuvb-179429860082301.jpg">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/gn2h1kip51pnb0j8fp-17907592900853.%E8%81%94%E5%8A%A8%E7%9A%AE%E8%82%A4%E6%B5%B7%E6%8A%A5.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/gn2h1kip51pnb0j8fp-17907592900853.%E8%81%94%E5%8A%A8%E7%9A%AE%E8%82%A4%E6%B5%B7%E6%8A%A5.jpg" width="100%" alt="gn2h1kip51pnb0j8fp-17907592900853.联动皮肤海报.png" title="gn2h1kip51pnb0j8fp-17907592900853.联动皮肤海报.png">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/u3s4g09ok15ui3g3un-17907592726942.%E8%81%94%E5%8A%A8cg.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/u3s4g09ok15ui3g3un-17907592726942.%E8%81%94%E5%8A%A8cg.jpg" width="100%" alt="u3s4g09ok15ui3g3un-17907592726942.联动cg.png" title="u3s4g09ok15ui3g3un-17907592726942.联动cg.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/r4tbh04qj887va1d91-17907592552701.%E8%81%94%E5%8A%A8kv.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/r4tbh04qj887va1d91-17907592552701.%E8%81%94%E5%8A%A8kv.jpg" width="100%" alt="r4tbh04qj887va1d91-17907592552701.联动kv.png" title="r4tbh04qj887va1d91-17907592552701.联动kv.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/3yp0x8vancbllw7ca2-179075923067109.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/3yp0x8vancbllw7ca2-179075923067109.jpg" width="100%" alt="3yp0x8vancbllw7ca2-179075923067109.png" title="3yp0x8vancbllw7ca2-179075923067109.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/09j4g41l2ap4e6aam1-179075921402308.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/09j4g41l2ap4e6aam1-179075921402308.jpg" width="100%" alt="09j4g41l2ap4e6aam1-179075921402308.png" title="09j4g41l2ap4e6aam1-179075921402308.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/isgp1zeofrp0qn2asm-179075919554907.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/isgp1zeofrp0qn2asm-179075919554907.jpg" width="100%" alt="isgp1zeofrp0qn2asm-179075919554907.png" title="isgp1zeofrp0qn2asm-179075919554907.png">
-      </a>
-    </td>
   </tr>
 </table>
 
@@ -311,6 +311,65 @@ Full API reference — query params, responses, and errors — lives in the [wor
 
 <table>
   <tr>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/5b6i063r4i38eousmy-179756772378601.%E7%9B%97%E6%A2%A6%E8%A1%8C%E8%80%85.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/5b6i063r4i38eousmy-179756772378601.%E7%9B%97%E6%A2%A6%E8%A1%8C%E8%80%85.jpg" width="100%" alt="5b6i063r4i38eousmy-179756772378601.盗梦行者.jpg" title="5b6i063r4i38eousmy-179756772378601.盗梦行者.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/88to66262s0miprhzk-179756769943110.%E8%A5%BF%E6%96%B9%E9%85%92%E5%90%A7%E5%AF%BB%E7%8C%AB%E6%A1%88.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/88to66262s0miprhzk-179756769943110.%E8%A5%BF%E6%96%B9%E9%85%92%E5%90%A7%E5%AF%BB%E7%8C%AB%E6%A1%88.jpg" width="100%" alt="88to66262s0miprhzk-179756769943110.西方酒吧寻猫案.jpg" title="88to66262s0miprhzk-179756769943110.西方酒吧寻猫案.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/v87jpjpix9ogkallkq-179756757813311.%E5%8D%A1%E4%BF%84%E6%96%AF2160%EF%BC%9A%E6%97%B6%E9%97%B4%E6%BC%AB%E6%B8%B8.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/v87jpjpix9ogkallkq-179756757813311.%E5%8D%A1%E4%BF%84%E6%96%AF2160%EF%BC%9A%E6%97%B6%E9%97%B4%E6%BC%AB%E6%B8%B8.jpg" width="100%" alt="v87jpjpix9ogkallkq-179756757813311.卡俄斯2160：时间漫游.jpg" title="v87jpjpix9ogkallkq-179756757813311.卡俄斯2160：时间漫游.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/zw3t2u8rdhmulbqwvp-179756754966303.%E5%B0%91%E5%A5%B3%E4%BB%AC%E7%9A%84%E5%A5%87%E5%B9%BB%E6%BC%82%E6%B5%81.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/zw3t2u8rdhmulbqwvp-179756754966303.%E5%B0%91%E5%A5%B3%E4%BB%AC%E7%9A%84%E5%A5%87%E5%B9%BB%E6%BC%82%E6%B5%81.jpg" width="100%" alt="zw3t2u8rdhmulbqwvp-179756754966303.少女们的奇幻漂流.jpg" title="zw3t2u8rdhmulbqwvp-179756754966303.少女们的奇幻漂流.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/g3ngs8wu788lzi4786-179756752479405.%E7%8B%82%E9%87%8E%E5%A4%B1%E9%80%9F.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/g3ngs8wu788lzi4786-179756752479405.%E7%8B%82%E9%87%8E%E5%A4%B1%E9%80%9F.jpg" width="100%" alt="g3ngs8wu788lzi4786-179756752479405.狂野失速.jpg" title="g3ngs8wu788lzi4786-179756752479405.狂野失速.jpg">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/0h9gfmkwen25c2pac0-179756749923308.%E8%89%BA%E6%9C%AF%E9%A6%86%E5%A5%87%E5%A6%99%E5%A4%9C.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/0h9gfmkwen25c2pac0-179756749923308.%E8%89%BA%E6%9C%AF%E9%A6%86%E5%A5%87%E5%A6%99%E5%A4%9C.jpg" width="100%" alt="0h9gfmkwen25c2pac0-179756749923308.艺术馆奇妙夜.jpg" title="0h9gfmkwen25c2pac0-179756749923308.艺术馆奇妙夜.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/xhr29ufltgd4polld7-179756746308107.%E6%9C%80%E6%96%B0.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/xhr29ufltgd4polld7-179756746308107.%E6%9C%80%E6%96%B0.jpg" width="100%" alt="xhr29ufltgd4polld7-179756746308107.最新.jpg" title="xhr29ufltgd4polld7-179756746308107.最新.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/hjci63ncbbtw7m98az-179756743495202.%E8%8C%B6%E4%BC%9A%E5%B0%91%E5%A5%B3.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/hjci63ncbbtw7m98az-179756743495202.%E8%8C%B6%E4%BC%9A%E5%B0%91%E5%A5%B3.jpg" width="100%" alt="hjci63ncbbtw7m98az-179756743495202.茶会少女.jpg" title="hjci63ncbbtw7m98az-179756743495202.茶会少女.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/zzjrsmu7nc8tat713c-179756738219909.%E5%B0%8F%E4%BA%BA%E5%9B%BD%E5%A5%87%E9%81%87%E8%AE%B0.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/zzjrsmu7nc8tat713c-179756738219909.%E5%B0%8F%E4%BA%BA%E5%9B%BD%E5%A5%87%E9%81%87%E8%AE%B0.jpg" width="100%" alt="zzjrsmu7nc8tat713c-179756738219909.小人国奇遇记.jpg" title="zzjrsmu7nc8tat713c-179756738219909.小人国奇遇记.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/7r6v7ejzfgmeylnuaa-179756734634704.%E6%B3%A2%E8%B0%B1%E4%B9%8B%E5%BF%83.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/7r6v7ejzfgmeylnuaa-179756734634704.%E6%B3%A2%E8%B0%B1%E4%B9%8B%E5%BF%83.jpg" width="100%" alt="7r6v7ejzfgmeylnuaa-179756734634704.波谱之心.jpg" title="7r6v7ejzfgmeylnuaa-179756734634704.波谱之心.jpg">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/33xi0vn9prfb07jfj3-179756731558506.%E9%AA%87%E5%AE%A2%E7%8E%8B%E5%9B%BD.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/33xi0vn9prfb07jfj3-179756731558506.%E9%AA%87%E5%AE%A2%E7%8E%8B%E5%9B%BD.jpg" width="100%" alt="33xi0vn9prfb07jfj3-179756731558506.骇客王国.jpg" title="33xi0vn9prfb07jfj3-179756731558506.骇客王国.jpg">
+      </a>
+    </td>
     <td width="20%" align="center" valign="middle">
       <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/07ffi92ky8rjs72xwm-179430188588305.jpg">
         <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/07ffi92ky8rjs72xwm-179430188588305.jpg" width="100%" alt="07ffi92ky8rjs72xwm-179430188588305.jpg" title="07ffi92ky8rjs72xwm-179430188588305.jpg">
@@ -331,65 +390,6 @@ Full API reference — query params, responses, and errors — lives in the [wor
         <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/b1fbvku6i1rd6mwqyt-179430197082603.jpg" width="100%" alt="b1fbvku6i1rd6mwqyt-179430197082603.jpg" title="b1fbvku6i1rd6mwqyt-179430197082603.jpg">
       </a>
     </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/fkv4nl3x5ljt6g90wv-179430203107301.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/fkv4nl3x5ljt6g90wv-179430203107301.jpg" width="100%" alt="fkv4nl3x5ljt6g90wv-179430203107301.jpg" title="fkv4nl3x5ljt6g90wv-179430203107301.jpg">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/g46lcylzmwj7zll7sz-179430174737708.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/g46lcylzmwj7zll7sz-179430174737708.jpg" width="100%" alt="g46lcylzmwj7zll7sz-179430174737708.png" title="g46lcylzmwj7zll7sz-179430174737708.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/mim7juc1t4wggqvcs8-179430179579807.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/mim7juc1t4wggqvcs8-179430179579807.jpg" width="100%" alt="mim7juc1t4wggqvcs8-179430179579807.jpg" title="mim7juc1t4wggqvcs8-179430179579807.jpg">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/q2goiukwk6af81ohng-179430184360806.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/q2goiukwk6af81ohng-179430184360806.jpg" width="100%" alt="q2goiukwk6af81ohng-179430184360806.jpg" title="q2goiukwk6af81ohng-179430184360806.jpg">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/v11txm01qhla6hzaqd-179430170870309.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/v11txm01qhla6hzaqd-179430170870309.jpg" width="100%" alt="v11txm01qhla6hzaqd-179430170870309.jpg" title="v11txm01qhla6hzaqd-179430170870309.jpg">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/4wrujajmbog2thbxei-17905944351681.%E8%81%94%E5%8A%A8kv.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/4wrujajmbog2thbxei-17905944351681.%E8%81%94%E5%8A%A8kv.jpg" width="100%" alt="4wrujajmbog2thbxei-17905944351681.联动kv.png" title="4wrujajmbog2thbxei-17905944351681.联动kv.png">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/uw3bczy05moo701vsu-17905944209442.%E8%81%94%E5%8A%A8cg.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/uw3bczy05moo701vsu-17905944209442.%E8%81%94%E5%8A%A8cg.jpg" width="100%" alt="uw3bczy05moo701vsu-17905944209442.联动cg.png" title="uw3bczy05moo701vsu-17905944209442.联动cg.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/09788f7ulou7xqbzu9-17905944012833.%E8%81%94%E5%8A%A8%E7%9A%AE%E8%82%A4%E6%B5%B7%E6%8A%A5.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/09788f7ulou7xqbzu9-17905944012833.%E8%81%94%E5%8A%A8%E7%9A%AE%E8%82%A4%E6%B5%B7%E6%8A%A5.jpg" width="100%" alt="09788f7ulou7xqbzu9-17905944012833.联动皮肤海报.png" title="09788f7ulou7xqbzu9-17905944012833.联动皮肤海报.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/64kiekf8tm7cecpy3x-179059413993201.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/64kiekf8tm7cecpy3x-179059413993201.jpg" width="100%" alt="64kiekf8tm7cecpy3x-179059413993201.png" title="64kiekf8tm7cecpy3x-179059413993201.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/je745ijy5wmwahipsf-179059412517502.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/je745ijy5wmwahipsf-179059412517502.jpg" width="100%" alt="je745ijy5wmwahipsf-179059412517502.png" title="je745ijy5wmwahipsf-179059412517502.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/p4521g0kq85twqosa3-179059411003303.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/p4521g0kq85twqosa3-179059411003303.jpg" width="100%" alt="p4521g0kq85twqosa3-179059411003303.png" title="p4521g0kq85twqosa3-179059411003303.png">
-      </a>
-    </td>
   </tr>
 </table>
 
@@ -397,6 +397,65 @@ Full API reference — query params, responses, and errors — lives in the [wor
 
 <table>
   <tr>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/0nl7rkr38vs0yoid8z-179756606066207.%E6%9C%80%E6%96%B0.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/0nl7rkr38vs0yoid8z-179756606066207.%E6%9C%80%E6%96%B0.jpg" width="100%" alt="0nl7rkr38vs0yoid8z-179756606066207.最新.jpg" title="0nl7rkr38vs0yoid8z-179756606066207.最新.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/1x5h25aslancylgye8-179756584188202.%E8%8C%B6%E4%BC%9A%E5%B0%91%E5%A5%B3.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/1x5h25aslancylgye8-179756584188202.%E8%8C%B6%E4%BC%9A%E5%B0%91%E5%A5%B3.jpg" width="100%" alt="1x5h25aslancylgye8-179756584188202.茶会少女.jpg" title="1x5h25aslancylgye8-179756584188202.茶会少女.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/4x7wc3sk6pmiu1tmrj-179756611864309.%E5%B0%8F%E4%BA%BA%E5%9B%BD%E5%A5%87%E9%81%87%E8%AE%B0.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/4x7wc3sk6pmiu1tmrj-179756611864309.%E5%B0%8F%E4%BA%BA%E5%9B%BD%E5%A5%87%E9%81%87%E8%AE%B0.jpg" width="100%" alt="4x7wc3sk6pmiu1tmrj-179756611864309.小人国奇遇记.jpg" title="4x7wc3sk6pmiu1tmrj-179756611864309.小人国奇遇记.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/8xfmrro77rfs5wlgtd-179756608221308.%E8%89%BA%E6%9C%AF%E9%A6%86%E5%A5%87%E5%A6%99%E5%A4%9C.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/8xfmrro77rfs5wlgtd-179756608221308.%E8%89%BA%E6%9C%AF%E9%A6%86%E5%A5%87%E5%A6%99%E5%A4%9C.jpg" width="100%" alt="8xfmrro77rfs5wlgtd-179756608221308.艺术馆奇妙夜.jpg" title="8xfmrro77rfs5wlgtd-179756608221308.艺术馆奇妙夜.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/g2hoq9moldbbmj4r5n-179756592560404.%E6%B3%A2%E8%B0%B1%E4%B9%8B%E5%BF%83.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/g2hoq9moldbbmj4r5n-179756592560404.%E6%B3%A2%E8%B0%B1%E4%B9%8B%E5%BF%83.jpg" width="100%" alt="g2hoq9moldbbmj4r5n-179756592560404.波谱之心.jpg" title="g2hoq9moldbbmj4r5n-179756592560404.波谱之心.jpg">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/j068x5cpg7u8yzxsvl-179756603203406.%E9%AA%87%E5%AE%A2%E7%8E%8B%E5%9B%BD.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/j068x5cpg7u8yzxsvl-179756603203406.%E9%AA%87%E5%AE%A2%E7%8E%8B%E5%9B%BD.jpg" width="100%" alt="j068x5cpg7u8yzxsvl-179756603203406.骇客王国.jpg" title="j068x5cpg7u8yzxsvl-179756603203406.骇客王国.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/jn2o0rqdjk0a16t63y-179756589663003.%E5%B0%91%E5%A5%B3%E4%BB%AC%E7%9A%84%E5%A5%87%E5%B9%BB%E6%BC%82%E6%B5%81.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/jn2o0rqdjk0a16t63y-179756589663003.%E5%B0%91%E5%A5%B3%E4%BB%AC%E7%9A%84%E5%A5%87%E5%B9%BB%E6%BC%82%E6%B5%81.jpg" width="100%" alt="jn2o0rqdjk0a16t63y-179756589663003.少女们的奇幻漂流.jpg" title="jn2o0rqdjk0a16t63y-179756589663003.少女们的奇幻漂流.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/kqdtlizh8c5a7ba09j-179756412709901.%E7%9B%97%E6%A2%A6%E8%A1%8C%E8%80%85.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/kqdtlizh8c5a7ba09j-179756412709901.%E7%9B%97%E6%A2%A6%E8%A1%8C%E8%80%85.jpg" width="100%" alt="kqdtlizh8c5a7ba09j-179756412709901.盗梦行者.jpg" title="kqdtlizh8c5a7ba09j-179756412709901.盗梦行者.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/o1sw54tuqrzbo6a7y2-179756617384311.%E5%8D%A1%E4%BF%84%E6%96%AF2160%EF%BC%9A%E6%97%B6%E9%97%B4%E6%BC%AB%E6%B8%B8.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/o1sw54tuqrzbo6a7y2-179756617384311.%E5%8D%A1%E4%BF%84%E6%96%AF2160%EF%BC%9A%E6%97%B6%E9%97%B4%E6%BC%AB%E6%B8%B8.jpg" width="100%" alt="o1sw54tuqrzbo6a7y2-179756617384311.卡俄斯2160：时间漫游.jpg" title="o1sw54tuqrzbo6a7y2-179756617384311.卡俄斯2160：时间漫游.jpg">
+      </a>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/qdq2earzo78lujtck3-179756596340105.%E7%8B%82%E9%87%8E%E5%A4%B1%E9%80%9F.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/qdq2earzo78lujtck3-179756596340105.%E7%8B%82%E9%87%8E%E5%A4%B1%E9%80%9F.jpg" width="100%" alt="qdq2earzo78lujtck3-179756596340105.狂野失速.jpg" title="qdq2earzo78lujtck3-179756596340105.狂野失速.jpg">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/spqpeq3f74wnst6w4v-179756614640310.%E8%A5%BF%E6%96%B9%E9%85%92%E5%90%A7%E5%AF%BB%E7%8C%AB%E6%A1%88.jpg">
+        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/spqpeq3f74wnst6w4v-179756614640310.%E8%A5%BF%E6%96%B9%E9%85%92%E5%90%A7%E5%AF%BB%E7%8C%AB%E6%A1%88.jpg" width="100%" alt="spqpeq3f74wnst6w4v-179756614640310.西方酒吧寻猫案.jpg" title="spqpeq3f74wnst6w4v-179756614640310.西方酒吧寻猫案.jpg">
+      </a>
+    </td>
     <td width="20%" align="center" valign="middle">
       <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/ufvmrckc40cmka6uf0-179439339950409.jpg">
         <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/ufvmrckc40cmka6uf0-179439339950409.jpg" width="100%" alt="ufvmrckc40cmka6uf0-179439339950409.jpg" title="ufvmrckc40cmka6uf0-179439339950409.jpg">
@@ -415,65 +474,6 @@ Full API reference — query params, responses, and errors — lives in the [wor
     <td width="20%" align="center" valign="middle">
       <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/1so2feohbce59y1s9j-179439335158906.jpg">
         <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/1so2feohbce59y1s9j-179439335158906.jpg" width="100%" alt="1so2feohbce59y1s9j-179439335158906.jpg" title="1so2feohbce59y1s9j-179439335158906.jpg">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/cujhr5h6tkv6skekeq-179439333681105.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/cujhr5h6tkv6skekeq-179439333681105.jpg" width="100%" alt="cujhr5h6tkv6skekeq-179439333681105.jpg" title="cujhr5h6tkv6skekeq-179439333681105.jpg">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/oy8g6lg6o5ggwkdocx-179439332351204.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/oy8g6lg6o5ggwkdocx-179439332351204.jpg" width="100%" alt="oy8g6lg6o5ggwkdocx-179439332351204.jpg" title="oy8g6lg6o5ggwkdocx-179439332351204.jpg">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/9k7l2kx2mpnf0r016z-179439330658803.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/9k7l2kx2mpnf0r016z-179439330658803.jpg" width="100%" alt="9k7l2kx2mpnf0r016z-179439330658803.jpg" title="9k7l2kx2mpnf0r016z-179439330658803.jpg">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/lb95i7qyv6c0l7c3ht-179439328950802.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/lb95i7qyv6c0l7c3ht-179439328950802.jpg" width="100%" alt="lb95i7qyv6c0l7c3ht-179439328950802.jpg" title="lb95i7qyv6c0l7c3ht-179439328950802.jpg">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/zvrxc4xgk0r1h1tb5o-179439326758001.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/zvrxc4xgk0r1h1tb5o-179439326758001.jpg" width="100%" alt="zvrxc4xgk0r1h1tb5o-179439326758001.jpg" title="zvrxc4xgk0r1h1tb5o-179439326758001.jpg">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/g6y7iiburii3xn2mba-17943925075993.%E8%81%94%E5%8A%A8%E7%9A%AE%E8%82%A4%E6%B5%B7%E6%8A%A5.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/g6y7iiburii3xn2mba-17943925075993.%E8%81%94%E5%8A%A8%E7%9A%AE%E8%82%A4%E6%B5%B7%E6%8A%A5.jpg" width="100%" alt="g6y7iiburii3xn2mba-17943925075993.联动皮肤海报.jpg" title="g6y7iiburii3xn2mba-17943925075993.联动皮肤海报.jpg">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/5ojxtpzlkf1bluoira-17943924893892.%E8%81%94%E5%8A%A8cg.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/5ojxtpzlkf1bluoira-17943924893892.%E8%81%94%E5%8A%A8cg.jpg" width="100%" alt="5ojxtpzlkf1bluoira-17943924893892.联动cg.jpg" title="5ojxtpzlkf1bluoira-17943924893892.联动cg.jpg">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/zqd0z8q6puwswk5n4s-17943924733781.%E8%81%94%E5%8A%A8kv.jpg">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/zqd0z8q6puwswk5n4s-17943924733781.%E8%81%94%E5%8A%A8kv.jpg" width="100%" alt="zqd0z8q6puwswk5n4s-17943924733781.联动kv.jpg" title="zqd0z8q6puwswk5n4s-17943924733781.联动kv.jpg">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/9tl8ybcktxkz4g11k9-179439243952509.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/9tl8ybcktxkz4g11k9-179439243952509.jpg" width="100%" alt="9tl8ybcktxkz4g11k9-179439243952509.png" title="9tl8ybcktxkz4g11k9-179439243952509.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/jj2vkek1ekmfgxprjm-179439242601508.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/jj2vkek1ekmfgxprjm-179439242601508.jpg" width="100%" alt="jj2vkek1ekmfgxprjm-179439242601508.png" title="jj2vkek1ekmfgxprjm-179439242601508.png">
-      </a>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <a href="https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/mu7lb6dppsh4v1mu6v-179439241051807.png">
-        <img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/mu7lb6dppsh4v1mu6v-179439241051807.jpg" width="100%" alt="mu7lb6dppsh4v1mu6v-179439241051807.png" title="mu7lb6dppsh4v1mu6v-179439241051807.png">
       </a>
     </td>
   </tr>
