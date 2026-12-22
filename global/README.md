@@ -1,12 +1,182 @@
 # Global Server — PGR Wallpaper Archive
 
-> Total: 455 wallpapers
+> Total: 465 wallpapers
 
 [Back to Main](https://github.com/SilverKnightKMA/pgr-wallpaper-archive)
 
 [View & Filter on GitHub Pages](https://pgr-wallpapers.tungvuthanh.com/?server=global)
 
 ## Gallery
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/oukwhuy6tsd85ys7eq-17979080790437%E5%91%A8%E5%B9%B4%E5%8D%A1%E4%BF%84%E6%96%AF.jpg" width="200" alt="oukwhuy6tsd85ys7eq-17979080790437周年卡俄斯.jpg" title="oukwhuy6tsd85ys7eq-17979080790437周年卡俄斯.jpg"> <strong>oukwhuy6tsd85ys7eq-17979080790437周年卡俄斯.jpg</strong>
+</summary>
+
+- **Name:** 综合行动报告纪念留影
+- **Published Date:** 2026-12-22 02:53:57
+- **Downloaded Date:** 2026-12-22T06:14:25Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.08 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/oukwhuy6tsd85ys7eq-17979080790437%E5%91%A8%E5%B9%B4%E5%8D%A1%E4%BF%84%E6%96%AF.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797868800000/oukwhuy6tsd85ys7eq-17979080790437周年卡俄斯.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/rf4iqcw14y51hkz8xd-17979080284517%E5%91%A8%E5%B9%B4%20%E8%8E%B1%E4%BA%9A.jpg" width="200" alt="rf4iqcw14y51hkz8xd-17979080284517周年 莱亚.jpg" title="rf4iqcw14y51hkz8xd-17979080284517周年 莱亚.jpg"> <strong>rf4iqcw14y51hkz8xd-17979080284517周年 莱亚.jpg</strong>
+</summary>
+
+- **Name:** 综合行动报告纪念留影
+- **Published Date:** 2026-12-22 02:53:40
+- **Downloaded Date:** 2026-12-22T06:14:25Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.77 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/rf4iqcw14y51hkz8xd-17979080284517%E5%91%A8%E5%B9%B4%20%E8%8E%B1%E4%BA%9A.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797868800000/rf4iqcw14y51hkz8xd-17979080284517周年 莱亚.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/kj5035wt8gd641jzx8-17979080122067%E5%91%A8%E5%B9%B4%20%E9%98%BF%E5%BE%B7%E8%8E%B1%E5%BE%B7.jpg" width="200" alt="kj5035wt8gd641jzx8-17979080122067周年 阿德莱德.jpg" title="kj5035wt8gd641jzx8-17979080122067周年 阿德莱德.jpg"> <strong>kj5035wt8gd641jzx8-17979080122067周年 阿德莱德.jpg</strong>
+</summary>
+
+- **Name:** 综合行动报告纪念留影
+- **Published Date:** 2026-12-22 02:53:21
+- **Downloaded Date:** 2026-12-22T06:14:25Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.45 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/kj5035wt8gd641jzx8-17979080122067%E5%91%A8%E5%B9%B4%20%E9%98%BF%E5%BE%B7%E8%8E%B1%E5%BE%B7.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797868800000/kj5035wt8gd641jzx8-17979080122067周年 阿德莱德.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/7f2bzrwvu65gv9fpdn-17979079926457%E5%91%A8%E5%B9%B4%20%E5%8D%A1%E5%88%97.jpg" width="200" alt="7f2bzrwvu65gv9fpdn-17979079926457周年 卡列.jpg" title="7f2bzrwvu65gv9fpdn-17979079926457周年 卡列.jpg"> <strong>7f2bzrwvu65gv9fpdn-17979079926457周年 卡列.jpg</strong>
+</summary>
+
+- **Name:** 综合行动报告纪念留影
+- **Published Date:** 2026-12-22 02:53:07
+- **Downloaded Date:** 2026-12-22T06:14:25Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.77 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/7f2bzrwvu65gv9fpdn-17979079926457%E5%91%A8%E5%B9%B4%20%E5%8D%A1%E5%88%97.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797868800000/7f2bzrwvu65gv9fpdn-17979079926457周年 卡列.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/vn52aylofy4f3n4md0-17979079790617%E5%91%A8%E5%B9%B4%20%E6%B5%B7%E4%BC%A6%E6%B1%80.jpg" width="200" alt="vn52aylofy4f3n4md0-17979079790617周年 海伦汀.jpg" title="vn52aylofy4f3n4md0-17979079790617周年 海伦汀.jpg"> <strong>vn52aylofy4f3n4md0-17979079790617周年 海伦汀.jpg</strong>
+</summary>
+
+- **Name:** 综合行动报告纪念留影
+- **Published Date:** 2026-12-22 02:52:51
+- **Downloaded Date:** 2026-12-22T06:14:25Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.07 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/vn52aylofy4f3n4md0-17979079790617%E5%91%A8%E5%B9%B4%20%E6%B5%B7%E4%BC%A6%E6%B1%80.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797868800000/vn52aylofy4f3n4md0-17979079790617周年 海伦汀.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/3v5qtjcl7kzp0ljbud-17979079644517%E5%91%A8%E5%B9%B4%20%E9%98%BF%E5%B0%94%E6%B3%95.jpg" width="200" alt="3v5qtjcl7kzp0ljbud-17979079644517周年 阿尔法.jpg" title="3v5qtjcl7kzp0ljbud-17979079644517周年 阿尔法.jpg"> <strong>3v5qtjcl7kzp0ljbud-17979079644517周年 阿尔法.jpg</strong>
+</summary>
+
+- **Name:** 综合行动报告纪念留影
+- **Published Date:** 2026-12-22 02:52:39
+- **Downloaded Date:** 2026-12-22T06:14:25Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.80 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/3v5qtjcl7kzp0ljbud-17979079644517%E5%91%A8%E5%B9%B4%20%E9%98%BF%E5%B0%94%E6%B3%95.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797868800000/3v5qtjcl7kzp0ljbud-17979079644517周年 阿尔法.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/vilhqk8wjjz9km3c0s-17979079506177%E5%91%A8%E5%B9%B4%20%E7%A5%9E%E5%A8%81.jpg" width="200" alt="vilhqk8wjjz9km3c0s-17979079506177周年 神威.jpg" title="vilhqk8wjjz9km3c0s-17979079506177周年 神威.jpg"> <strong>vilhqk8wjjz9km3c0s-17979079506177周年 神威.jpg</strong>
+</summary>
+
+- **Name:** 综合行动报告纪念留影
+- **Published Date:** 2026-12-22 02:52:26
+- **Downloaded Date:** 2026-12-22T06:14:25Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.24 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/vilhqk8wjjz9km3c0s-17979079506177%E5%91%A8%E5%B9%B4%20%E7%A5%9E%E5%A8%81.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797868800000/vilhqk8wjjz9km3c0s-17979079506177周年 神威.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/0vleyzmnw8cde0lfjb-17979079349687%E5%91%A8%E5%B9%B4%20%E6%B6%85%E7%BC%87%E5%A8%85.jpg" width="200" alt="0vleyzmnw8cde0lfjb-17979079349687周年 涅缇娅.jpg" title="0vleyzmnw8cde0lfjb-17979079349687周年 涅缇娅.jpg"> <strong>0vleyzmnw8cde0lfjb-17979079349687周年 涅缇娅.jpg</strong>
+</summary>
+
+- **Name:** 综合行动报告纪念留影
+- **Published Date:** 2026-12-22 02:52:09
+- **Downloaded Date:** 2026-12-22T06:14:25Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.12 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/0vleyzmnw8cde0lfjb-17979079349687%E5%91%A8%E5%B9%B4%20%E6%B6%85%E7%BC%87%E5%A8%85.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797868800000/0vleyzmnw8cde0lfjb-17979079349687周年 涅缇娅.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/ux0pji0upig1o6sa7q-17979079205667%E5%91%A8%E5%B9%B4%20%E7%BD%97%E5%A1%9E%E5%A1%94.jpg" width="200" alt="ux0pji0upig1o6sa7q-17979079205667周年 罗塞塔.jpg" title="ux0pji0upig1o6sa7q-17979079205667周年 罗塞塔.jpg"> <strong>ux0pji0upig1o6sa7q-17979079205667周年 罗塞塔.jpg</strong>
+</summary>
+
+- **Name:** 综合行动报告纪念留影
+- **Published Date:** 2026-12-22 02:51:54
+- **Downloaded Date:** 2026-12-22T06:14:25Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.76 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/ux0pji0upig1o6sa7q-17979079205667%E5%91%A8%E5%B9%B4%20%E7%BD%97%E5%A1%9E%E5%A1%94.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797868800000/ux0pji0upig1o6sa7q-17979079205667周年 罗塞塔.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/yf2u3qvf7t61kz0b80-17979079058417%E5%91%A8%E5%B9%B4%20%20%E5%B8%83%E5%81%B6%E7%86%8A.jpg" width="200" alt="yf2u3qvf7t61kz0b80-17979079058417周年  布偶熊.jpg" title="yf2u3qvf7t61kz0b80-17979079058417周年  布偶熊.jpg"> <strong>yf2u3qvf7t61kz0b80-17979079058417周年  布偶熊.jpg</strong>
+</summary>
+
+- **Name:** 综合行动报告纪念留影
+- **Published Date:** 2026-12-22 02:51:34
+- **Downloaded Date:** 2026-12-22T06:14:25Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.92 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/yf2u3qvf7t61kz0b80-17979079058417%E5%91%A8%E5%B9%B4%20%20%E5%B8%83%E5%81%B6%E7%86%8A.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797868800000/yf2u3qvf7t61kz0b80-17979079058417周年  布偶熊.jpg">Original</a>
+
+</details>
 
 <details>
 <summary>
