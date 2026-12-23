@@ -1,12 +1,318 @@
 # Global Server — PGR Wallpaper Archive
 
-> Total: 465 wallpapers
+> Total: 483 wallpapers
 
 [Back to Main](https://github.com/SilverKnightKMA/pgr-wallpaper-archive)
 
 [View & Filter on GitHub Pages](https://pgr-wallpapers.tungvuthanh.com/?server=global)
 
 ## Gallery
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/1jndjyt2qcl2vhrn5z-179799781162118.jpg" width="200" alt="1jndjyt2qcl2vhrn5z-179799781162118.jpg" title="1jndjyt2qcl2vhrn5z-179799781162118.jpg"> <strong>1jndjyt2qcl2vhrn5z-179799781162118.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:49:48
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 872.9 KB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/1jndjyt2qcl2vhrn5z-179799781162118.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/1jndjyt2qcl2vhrn5z-179799781162118.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/63f248zbvfmub7ynjn-179799777957217.jpg" width="200" alt="63f248zbvfmub7ynjn-179799777957217.jpg" title="63f248zbvfmub7ynjn-179799777957217.jpg"> <strong>63f248zbvfmub7ynjn-179799777957217.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:49:34
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.94 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/63f248zbvfmub7ynjn-179799777957217.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/63f248zbvfmub7ynjn-179799777957217.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/iyrhuna1n7j1edwznk-179799774936116.jpg" width="200" alt="iyrhuna1n7j1edwznk-179799774936116.jpg" title="iyrhuna1n7j1edwznk-179799774936116.jpg"> <strong>iyrhuna1n7j1edwznk-179799774936116.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:49:03
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.05 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/iyrhuna1n7j1edwznk-179799774936116.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/iyrhuna1n7j1edwznk-179799774936116.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/slbupwi7ffjcawp345-179799769588315.jpg" width="200" alt="slbupwi7ffjcawp345-179799769588315.jpg" title="slbupwi7ffjcawp345-179799769588315.jpg"> <strong>slbupwi7ffjcawp345-179799769588315.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:48:08
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.28 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/slbupwi7ffjcawp345-179799769588315.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/slbupwi7ffjcawp345-179799769588315.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/vqo40gwbs8vt6cwn4j-179799766779814.jpg" width="200" alt="vqo40gwbs8vt6cwn4j-179799766779814.jpg" title="vqo40gwbs8vt6cwn4j-179799766779814.jpg"> <strong>vqo40gwbs8vt6cwn4j-179799766779814.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:47:43
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.29 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/vqo40gwbs8vt6cwn4j-179799766779814.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/vqo40gwbs8vt6cwn4j-179799766779814.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/khtt31cxg8lfqt7v16-179799765592113.jpg" width="200" alt="khtt31cxg8lfqt7v16-179799765592113.jpg" title="khtt31cxg8lfqt7v16-179799765592113.jpg"> <strong>khtt31cxg8lfqt7v16-179799765592113.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:47:30
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.00 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/khtt31cxg8lfqt7v16-179799765592113.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/khtt31cxg8lfqt7v16-179799765592113.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/tyitw0auamczmdaxiy-179799764222512.jpg" width="200" alt="tyitw0auamczmdaxiy-179799764222512.jpg" title="tyitw0auamczmdaxiy-179799764222512.jpg"> <strong>tyitw0auamczmdaxiy-179799764222512.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:47:17
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 983.1 KB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/tyitw0auamczmdaxiy-179799764222512.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/tyitw0auamczmdaxiy-179799764222512.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/rvo4rd8hildjpz85dw-179799762892911.jpg" width="200" alt="rvo4rd8hildjpz85dw-179799762892911.jpg" title="rvo4rd8hildjpz85dw-179799762892911.jpg"> <strong>rvo4rd8hildjpz85dw-179799762892911.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:46:54
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.44 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/rvo4rd8hildjpz85dw-179799762892911.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/rvo4rd8hildjpz85dw-179799762892911.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/4owzwsbfgf85fec15n-179799760659010.jpg" width="200" alt="4owzwsbfgf85fec15n-179799760659010.jpg" title="4owzwsbfgf85fec15n-179799760659010.jpg"> <strong>4owzwsbfgf85fec15n-179799760659010.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:46:33
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.57 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/4owzwsbfgf85fec15n-179799760659010.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/4owzwsbfgf85fec15n-179799760659010.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/7muxyj2t84mdqm5uoz-179799758282609.jpg" width="200" alt="7muxyj2t84mdqm5uoz-179799758282609.jpg" title="7muxyj2t84mdqm5uoz-179799758282609.jpg"> <strong>7muxyj2t84mdqm5uoz-179799758282609.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:46:15
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.34 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/7muxyj2t84mdqm5uoz-179799758282609.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/7muxyj2t84mdqm5uoz-179799758282609.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/j15qsjukcgy2h6p3im-179799756921908.jpg" width="200" alt="j15qsjukcgy2h6p3im-179799756921908.jpg" title="j15qsjukcgy2h6p3im-179799756921908.jpg"> <strong>j15qsjukcgy2h6p3im-179799756921908.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:46:03
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.32 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/j15qsjukcgy2h6p3im-179799756921908.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/j15qsjukcgy2h6p3im-179799756921908.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/l59qa69t4hraynr5sa-179799755506607.jpg" width="200" alt="l59qa69t4hraynr5sa-179799755506607.jpg" title="l59qa69t4hraynr5sa-179799755506607.jpg"> <strong>l59qa69t4hraynr5sa-179799755506607.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:45:50
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.62 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/l59qa69t4hraynr5sa-179799755506607.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/l59qa69t4hraynr5sa-179799755506607.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/ckj24jf478rzlq5sit-179799751906006.jpg" width="200" alt="ckj24jf478rzlq5sit-179799751906006.jpg" title="ckj24jf478rzlq5sit-179799751906006.jpg"> <strong>ckj24jf478rzlq5sit-179799751906006.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:45:13
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1009.8 KB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/ckj24jf478rzlq5sit-179799751906006.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/ckj24jf478rzlq5sit-179799751906006.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/224hdxhvhaeethi47w-179799750439305.jpg" width="200" alt="224hdxhvhaeethi47w-179799750439305.jpg" title="224hdxhvhaeethi47w-179799750439305.jpg"> <strong>224hdxhvhaeethi47w-179799750439305.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:44:59
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.80 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/224hdxhvhaeethi47w-179799750439305.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/224hdxhvhaeethi47w-179799750439305.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/1ultah86bdaxwz2bfz-179799748437904.jpg" width="200" alt="1ultah86bdaxwz2bfz-179799748437904.jpg" title="1ultah86bdaxwz2bfz-179799748437904.jpg"> <strong>1ultah86bdaxwz2bfz-179799748437904.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:44:40
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.60 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/1ultah86bdaxwz2bfz-179799748437904.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/1ultah86bdaxwz2bfz-179799748437904.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/po77ofa04kutjgak7x-179799747097903.jpg" width="200" alt="po77ofa04kutjgak7x-179799747097903.jpg" title="po77ofa04kutjgak7x-179799747097903.jpg"> <strong>po77ofa04kutjgak7x-179799747097903.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:44:26
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.97 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/po77ofa04kutjgak7x-179799747097903.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/po77ofa04kutjgak7x-179799747097903.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/gj6ju98aset8lp199s-179799745438802.jpg" width="200" alt="gj6ju98aset8lp199s-179799745438802.jpg" title="gj6ju98aset8lp199s-179799745438802.jpg"> <strong>gj6ju98aset8lp199s-179799745438802.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:44:09
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.11 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/gj6ju98aset8lp199s-179799745438802.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/gj6ju98aset8lp199s-179799745438802.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/c7wb5ahfq626v112am-179799742209101.jpg" width="200" alt="c7wb5ahfq626v112am-179799742209101.jpg" title="c7wb5ahfq626v112am-179799742209101.jpg"> <strong>c7wb5ahfq626v112am-179799742209101.jpg</strong>
+</summary>
+
+- **Name:** 愿你生于明日
+- **Published Date:** 2026-12-23 03:40:24
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.51 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/c7wb5ahfq626v112am-179799742209101.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/c7wb5ahfq626v112am-179799742209101.jpg">Original</a>
+
+</details>
 
 <details>
 <summary>

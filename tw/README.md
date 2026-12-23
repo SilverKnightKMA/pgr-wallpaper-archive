@@ -1,12 +1,182 @@
 # TW Server — PGR Wallpaper Archive
 
-> Total: 298 wallpapers
+> Total: 308 wallpapers
 
 [Back to Main](https://github.com/SilverKnightKMA/pgr-wallpaper-archive)
 
 [View & Filter on GitHub Pages](https://pgr-wallpapers.tungvuthanh.com/?server=tw)
 
 ## Gallery
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/pfv4sa0x4j9fuju80d-17978508632587%E5%91%A8%E5%B9%B4%20%20%E5%B8%83%E5%81%B6%E7%86%8A.jpg" width="200" alt="pfv4sa0x4j9fuju80d-17978508632587周年  布偶熊.jpg" title="pfv4sa0x4j9fuju80d-17978508632587周年  布偶熊.jpg"> <strong>pfv4sa0x4j9fuju80d-17978508632587周年  布偶熊.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-22 09:59:57
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.92 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/pfv4sa0x4j9fuju80d-17978508632587%E5%91%A8%E5%B9%B4%20%20%E5%B8%83%E5%81%B6%E7%86%8A.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797782400000/pfv4sa0x4j9fuju80d-17978508632587周年  布偶熊.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/emuw7rk9ekiot7jfci-17978512407727%E5%91%A8%E5%B9%B4%E5%8D%A1%E4%BF%84%E6%96%AF.jpg" width="200" alt="emuw7rk9ekiot7jfci-17978512407727周年卡俄斯.jpg" title="emuw7rk9ekiot7jfci-17978512407727周年卡俄斯.jpg"> <strong>emuw7rk9ekiot7jfci-17978512407727周年卡俄斯.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-22 09:59:56
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.08 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/emuw7rk9ekiot7jfci-17978512407727%E5%91%A8%E5%B9%B4%E5%8D%A1%E4%BF%84%E6%96%AF.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797782400000/emuw7rk9ekiot7jfci-17978512407727周年卡俄斯.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/ox5dnzonjqc3oeivr6-17978511242407%E5%91%A8%E5%B9%B4%20%E5%8D%A1%E5%88%97.jpg" width="200" alt="ox5dnzonjqc3oeivr6-17978511242407周年 卡列.jpg" title="ox5dnzonjqc3oeivr6-17978511242407周年 卡列.jpg"> <strong>ox5dnzonjqc3oeivr6-17978511242407周年 卡列.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-22 09:59:47
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.78 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/ox5dnzonjqc3oeivr6-17978511242407%E5%91%A8%E5%B9%B4%20%E5%8D%A1%E5%88%97.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797782400000/ox5dnzonjqc3oeivr6-17978511242407周年 卡列.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/ghtivt6jr13m4jsk6i-17978509929187%E5%91%A8%E5%B9%B4%20%E9%98%BF%E5%B0%94%E6%B3%95.jpg" width="200" alt="ghtivt6jr13m4jsk6i-17978509929187周年 阿尔法.jpg" title="ghtivt6jr13m4jsk6i-17978509929187周年 阿尔法.jpg"> <strong>ghtivt6jr13m4jsk6i-17978509929187周年 阿尔法.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-22 09:59:45
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.80 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/ghtivt6jr13m4jsk6i-17978509929187%E5%91%A8%E5%B9%B4%20%E9%98%BF%E5%B0%94%E6%B3%95.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797782400000/ghtivt6jr13m4jsk6i-17978509929187周年 阿尔法.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/0rdzif3klollswukbg-17978511578987%E5%91%A8%E5%B9%B4%20%E9%98%BF%E5%BE%B7%E8%8E%B1%E5%BE%B7.jpg" width="200" alt="0rdzif3klollswukbg-17978511578987周年 阿德莱德.jpg" title="0rdzif3klollswukbg-17978511578987周年 阿德莱德.jpg"> <strong>0rdzif3klollswukbg-17978511578987周年 阿德莱德.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-22 09:59:37
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.45 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/0rdzif3klollswukbg-17978511578987%E5%91%A8%E5%B9%B4%20%E9%98%BF%E5%BE%B7%E8%8E%B1%E5%BE%B7.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797782400000/0rdzif3klollswukbg-17978511578987周年 阿德莱德.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/jz3nvupq4p9q2w8pdi-17978510350387%E5%91%A8%E5%B9%B4%20%E6%B5%B7%E4%BC%A6%E6%B1%80.jpg" width="200" alt="jz3nvupq4p9q2w8pdi-17978510350387周年 海伦汀.jpg" title="jz3nvupq4p9q2w8pdi-17978510350387周年 海伦汀.jpg"> <strong>jz3nvupq4p9q2w8pdi-17978510350387周年 海伦汀.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-22 09:59:27
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.07 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/jz3nvupq4p9q2w8pdi-17978510350387%E5%91%A8%E5%B9%B4%20%E6%B5%B7%E4%BC%A6%E6%B1%80.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797782400000/jz3nvupq4p9q2w8pdi-17978510350387周年 海伦汀.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/d9asf5blxvp3uwlayg-17978509098037%E5%91%A8%E5%B9%B4%20%E7%BD%97%E5%A1%9E%E5%A1%94.jpg" width="200" alt="d9asf5blxvp3uwlayg-17978509098037周年 罗塞塔.jpg" title="d9asf5blxvp3uwlayg-17978509098037周年 罗塞塔.jpg"> <strong>d9asf5blxvp3uwlayg-17978509098037周年 罗塞塔.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-22 09:59:19
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.76 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/d9asf5blxvp3uwlayg-17978509098037%E5%91%A8%E5%B9%B4%20%E7%BD%97%E5%A1%9E%E5%A1%94.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797782400000/d9asf5blxvp3uwlayg-17978509098037周年 罗塞塔.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/rew1cqjveunne3hbec-17978510707567%E5%91%A8%E5%B9%B4%20%E7%A5%9E%E5%A8%81.jpg" width="200" alt="rew1cqjveunne3hbec-17978510707567周年 神威.jpg" title="rew1cqjveunne3hbec-17978510707567周年 神威.jpg"> <strong>rew1cqjveunne3hbec-17978510707567周年 神威.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-22 09:59:10
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.24 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/rew1cqjveunne3hbec-17978510707567%E5%91%A8%E5%B9%B4%20%E7%A5%9E%E5%A8%81.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797782400000/rew1cqjveunne3hbec-17978510707567周年 神威.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/xvklqbtvdxxbfzhyy1-17978511909387%E5%91%A8%E5%B9%B4%20%E8%8E%B1%E4%BA%9A.jpg" width="200" alt="xvklqbtvdxxbfzhyy1-17978511909387周年 莱亚.jpg" title="xvklqbtvdxxbfzhyy1-17978511909387周年 莱亚.jpg"> <strong>xvklqbtvdxxbfzhyy1-17978511909387周年 莱亚.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-22 09:59:07
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.77 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/xvklqbtvdxxbfzhyy1-17978511909387%E5%91%A8%E5%B9%B4%20%E8%8E%B1%E4%BA%9A.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797782400000/xvklqbtvdxxbfzhyy1-17978511909387周年 莱亚.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/ap4bz4ci5mk1fp8oy6-17978509528517%E5%91%A8%E5%B9%B4%20%E6%B6%85%E7%BC%87%E5%A8%85.jpg" width="200" alt="ap4bz4ci5mk1fp8oy6-17978509528517周年 涅缇娅.jpg" title="ap4bz4ci5mk1fp8oy6-17978509528517周年 涅缇娅.jpg"> <strong>ap4bz4ci5mk1fp8oy6-17978509528517周年 涅缇娅.jpg</strong>
+</summary>
+
+- **Name:** 願你生於明日
+- **Published Date:** 2026-12-22 09:59:00
+- **Downloaded Date:** 2026-12-23T05:35:41Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.12 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/ap4bz4ci5mk1fp8oy6-17978509528517%E5%91%A8%E5%B9%B4%20%E6%B6%85%E7%BC%87%E5%A8%85.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797782400000/ap4bz4ci5mk1fp8oy6-17978509528517周年 涅缇娅.jpg">Original</a>
+
+</details>
 
 <details>
 <summary>
