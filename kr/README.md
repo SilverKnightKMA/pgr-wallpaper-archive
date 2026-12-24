@@ -1,12 +1,488 @@
 # KR Server — PGR Wallpaper Archive
 
-> Total: 642 wallpapers
+> Total: 670 wallpapers
 
 [Back to Main](https://github.com/SilverKnightKMA/pgr-wallpaper-archive)
 
 [View & Filter on GitHub Pages](https://pgr-wallpapers.tungvuthanh.com/?server=kr)
 
 ## Gallery
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/0u44jdty9wxcp3rvaz-179799724153305.jpg" width="200" alt="0u44jdty9wxcp3rvaz-179799724153305.jpg" title="0u44jdty9wxcp3rvaz-179799724153305.jpg"> <strong>0u44jdty9wxcp3rvaz-179799724153305.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.80 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/0u44jdty9wxcp3rvaz-179799724153305.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/0u44jdty9wxcp3rvaz-179799724153305.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/1qwkfapp2l9xr96qkm-17979978340987.jpg" width="200" alt="1qwkfapp2l9xr96qkm-17979978340987.jpg" title="1qwkfapp2l9xr96qkm-17979978340987.jpg"> <strong>1qwkfapp2l9xr96qkm-17979978340987.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.77 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/1qwkfapp2l9xr96qkm-17979978340987.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/1qwkfapp2l9xr96qkm-17979978340987.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/4uya1k78moniiffgnu-179799713199601.jpg" width="200" alt="4uya1k78moniiffgnu-179799713199601.jpg" title="4uya1k78moniiffgnu-179799713199601.jpg"> <strong>4uya1k78moniiffgnu-179799713199601.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.51 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/4uya1k78moniiffgnu-179799713199601.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/4uya1k78moniiffgnu-179799713199601.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/5306p1lgvv2er8wluy-179799719200503.jpg" width="200" alt="5306p1lgvv2er8wluy-179799719200503.jpg" title="5306p1lgvv2er8wluy-179799719200503.jpg"> <strong>5306p1lgvv2er8wluy-179799719200503.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.97 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/5306p1lgvv2er8wluy-179799719200503.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/5306p1lgvv2er8wluy-179799719200503.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/5jkcen45pt1ijqdqum-17979979261208.jpg" width="200" alt="5jkcen45pt1ijqdqum-17979979261208.jpg" title="5jkcen45pt1ijqdqum-17979979261208.jpg"> <strong>5jkcen45pt1ijqdqum-17979979261208.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.45 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/5jkcen45pt1ijqdqum-17979979261208.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/5jkcen45pt1ijqdqum-17979979261208.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/79u1qogqher1j0aygw-179799715922802.jpg" width="200" alt="79u1qogqher1j0aygw-179799715922802.jpg" title="79u1qogqher1j0aygw-179799715922802.jpg"> <strong>79u1qogqher1j0aygw-179799715922802.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.11 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/79u1qogqher1j0aygw-179799715922802.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/79u1qogqher1j0aygw-179799715922802.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/7j9d4qq4477xhede77-179799796493710.jpg" width="200" alt="7j9d4qq4477xhede77-179799796493710.jpg" title="7j9d4qq4477xhede77-179799796493710.jpg"> <strong>7j9d4qq4477xhede77-179799796493710.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.08 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/7j9d4qq4477xhede77-179799796493710.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/7j9d4qq4477xhede77-179799796493710.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/7zqdptbfqiy0ngu0dm-17979977717634.jpg" width="200" alt="7zqdptbfqiy0ngu0dm-17979977717634.jpg" title="7zqdptbfqiy0ngu0dm-17979977717634.jpg"> <strong>7zqdptbfqiy0ngu0dm-17979977717634.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.24 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/7zqdptbfqiy0ngu0dm-17979977717634.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/7zqdptbfqiy0ngu0dm-17979977717634.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/chsw637ouajqkit1or-17979976983892.jpg" width="200" alt="chsw637ouajqkit1or-17979976983892.jpg" title="chsw637ouajqkit1or-17979976983892.jpg"> <strong>chsw637ouajqkit1or-17979976983892.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.76 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/chsw637ouajqkit1or-17979976983892.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/chsw637ouajqkit1or-17979976983892.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/cslc61dlvckqgse4wb-17979976765001.jpg" width="200" alt="cslc61dlvckqgse4wb-17979976765001.jpg" title="cslc61dlvckqgse4wb-17979976765001.jpg"> <strong>cslc61dlvckqgse4wb-17979976765001.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.92 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/cslc61dlvckqgse4wb-17979976765001.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/cslc61dlvckqgse4wb-17979976765001.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/db0hotisb3tt727nnz-179799756719016.jpg" width="200" alt="db0hotisb3tt727nnz-179799756719016.jpg" title="db0hotisb3tt727nnz-179799756719016.jpg"> <strong>db0hotisb3tt727nnz-179799756719016.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.05 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/db0hotisb3tt727nnz-179799756719016.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/db0hotisb3tt727nnz-179799756719016.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/dlwi908zj2z1b7cqvl-179799761357118.jpg" width="200" alt="dlwi908zj2z1b7cqvl-179799761357118.jpg" title="dlwi908zj2z1b7cqvl-179799761357118.jpg"> <strong>dlwi908zj2z1b7cqvl-179799761357118.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 870.6 KB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/dlwi908zj2z1b7cqvl-179799761357118.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/dlwi908zj2z1b7cqvl-179799761357118.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/exq93a7f143ywl1h2y-17979978152016.jpg" width="200" alt="exq93a7f143ywl1h2y-17979978152016.jpg" title="exq93a7f143ywl1h2y-17979978152016.jpg"> <strong>exq93a7f143ywl1h2y-17979978152016.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.07 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/exq93a7f143ywl1h2y-17979978152016.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/exq93a7f143ywl1h2y-17979978152016.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/fv30w306tggxg6n1kj-179799734226609.jpg" width="200" alt="fv30w306tggxg6n1kj-179799734226609.jpg" title="fv30w306tggxg6n1kj-179799734226609.jpg"> <strong>fv30w306tggxg6n1kj-179799734226609.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.34 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/fv30w306tggxg6n1kj-179799734226609.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/fv30w306tggxg6n1kj-179799734226609.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/g2m8x0m3s2a1ccpav6-179799752722114.jpg" width="200" alt="g2m8x0m3s2a1ccpav6-179799752722114.jpg" title="g2m8x0m3s2a1ccpav6-179799752722114.jpg"> <strong>g2m8x0m3s2a1ccpav6-179799752722114.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.28 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/g2m8x0m3s2a1ccpav6-179799752722114.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/g2m8x0m3s2a1ccpav6-179799752722114.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/gmf2me4bbtdesxzyie-17979977931175.jpg" width="200" alt="gmf2me4bbtdesxzyie-17979977931175.jpg" title="gmf2me4bbtdesxzyie-17979977931175.jpg"> <strong>gmf2me4bbtdesxzyie-17979977931175.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.80 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/gmf2me4bbtdesxzyie-17979977931175.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/gmf2me4bbtdesxzyie-17979977931175.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/gscse76j9khspec0hw-17979979442589.jpg" width="200" alt="gscse76j9khspec0hw-17979979442589.jpg" title="gscse76j9khspec0hw-17979979442589.jpg"> <strong>gscse76j9khspec0hw-17979979442589.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.77 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/gscse76j9khspec0hw-17979979442589.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/gscse76j9khspec0hw-17979979442589.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/h6ndulpmcu7xpd0e58-179799721427704.jpg" width="200" alt="h6ndulpmcu7xpd0e58-179799721427704.jpg" title="h6ndulpmcu7xpd0e58-179799721427704.jpg"> <strong>h6ndulpmcu7xpd0e58-179799721427704.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.59 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/h6ndulpmcu7xpd0e58-179799721427704.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/h6ndulpmcu7xpd0e58-179799721427704.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/i3e1v93auvaqks0ro4-179799740469711.jpg" width="200" alt="i3e1v93auvaqks0ro4-179799740469711.jpg" title="i3e1v93auvaqks0ro4-179799740469711.jpg"> <strong>i3e1v93auvaqks0ro4-179799740469711.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.44 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/i3e1v93auvaqks0ro4-179799740469711.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/i3e1v93auvaqks0ro4-179799740469711.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/iy6pll3q3pet13c41x-179799745591812.jpg" width="200" alt="iy6pll3q3pet13c41x-179799745591812.jpg" title="iy6pll3q3pet13c41x-179799745591812.jpg"> <strong>iy6pll3q3pet13c41x-179799745591812.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 980.4 KB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/iy6pll3q3pet13c41x-179799745591812.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/iy6pll3q3pet13c41x-179799745591812.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/l57glhi7ifwymwpmy7-179799728458207.jpg" width="200" alt="l57glhi7ifwymwpmy7-179799728458207.jpg" title="l57glhi7ifwymwpmy7-179799728458207.jpg"> <strong>l57glhi7ifwymwpmy7-179799728458207.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.62 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/l57glhi7ifwymwpmy7-179799728458207.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/l57glhi7ifwymwpmy7-179799728458207.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/ocktg9cj3tcmdqewx7-179799726458506.jpg" width="200" alt="ocktg9cj3tcmdqewx7-179799726458506.jpg" title="ocktg9cj3tcmdqewx7-179799726458506.jpg"> <strong>ocktg9cj3tcmdqewx7-179799726458506.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1007.1 KB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/ocktg9cj3tcmdqewx7-179799726458506.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/ocktg9cj3tcmdqewx7-179799726458506.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/p0sh7cnczdnpjnlloi-179799738001810.jpg" width="200" alt="p0sh7cnczdnpjnlloi-179799738001810.jpg" title="p0sh7cnczdnpjnlloi-179799738001810.jpg"> <strong>p0sh7cnczdnpjnlloi-179799738001810.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.57 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/p0sh7cnczdnpjnlloi-179799738001810.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/p0sh7cnczdnpjnlloi-179799738001810.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/puysppqgut21jg05n9-179799758780517.jpg" width="200" alt="puysppqgut21jg05n9-179799758780517.jpg" title="puysppqgut21jg05n9-179799758780517.jpg"> <strong>puysppqgut21jg05n9-179799758780517.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.93 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/puysppqgut21jg05n9-179799758780517.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/puysppqgut21jg05n9-179799758780517.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/sgjo1fp6u7sau8dtjp-179799750567513.jpg" width="200" alt="sgjo1fp6u7sau8dtjp-179799750567513.jpg" title="sgjo1fp6u7sau8dtjp-179799750567513.jpg"> <strong>sgjo1fp6u7sau8dtjp-179799750567513.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.00 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/sgjo1fp6u7sau8dtjp-179799750567513.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/sgjo1fp6u7sau8dtjp-179799750567513.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/uetpv2hc0eg350bps7-17979977470793.jpg" width="200" alt="uetpv2hc0eg350bps7-17979977470793.jpg" title="uetpv2hc0eg350bps7-17979977470793.jpg"> <strong>uetpv2hc0eg350bps7-17979977470793.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.12 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/uetpv2hc0eg350bps7-17979977470793.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/uetpv2hc0eg350bps7-17979977470793.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/v7ry1clwnfjai9kykc-179799754736515.jpg" width="200" alt="v7ry1clwnfjai9kykc-179799754736515.jpg" title="v7ry1clwnfjai9kykc-179799754736515.jpg"> <strong>v7ry1clwnfjai9kykc-179799754736515.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.28 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/v7ry1clwnfjai9kykc-179799754736515.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/v7ry1clwnfjai9kykc-179799754736515.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/vep1c5pffkww77y9qr-179799731056208.jpg" width="200" alt="vep1c5pffkww77y9qr-179799731056208.jpg" title="vep1c5pffkww77y9qr-179799731056208.jpg"> <strong>vep1c5pffkww77y9qr-179799731056208.jpg</strong>
+</summary>
+
+- **Name:** 7.0
+- **Published Date:** 2026-12-23 10:00:00
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.32 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/vep1c5pffkww77y9qr-179799731056208.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1797955200000/vep1c5pffkww77y9qr-179799731056208.jpg">Original</a>
+
+</details>
 
 <details>
 <summary>

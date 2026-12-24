@@ -1,12 +1,29 @@
 # JP Server — PGR Wallpaper Archive
 
-> Total: 802 wallpapers
+> Total: 803 wallpapers
 
 [Back to Main](https://github.com/SilverKnightKMA/pgr-wallpaper-archive)
 
 [View & Filter on GitHub Pages](https://pgr-wallpapers.tungvuthanh.com/?server=jp)
 
 ## Gallery
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/e7jd5ipb10zz0c21ya-1798079304739%E6%9B%BF%E6%8D%A206-%E6%97%A5.jpg" width="200" alt="e7jd5ipb10zz0c21ya-1798079304739替换06-日.jpg" title="e7jd5ipb10zz0c21ya-1798079304739替换06-日.jpg"> <strong>e7jd5ipb10zz0c21ya-1798079304739替换06-日.jpg</strong>
+</summary>
+
+- **Name:** 7.0版本壁纸19
+- **Published Date:** 2026-12-24 02:28:10
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.49 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/e7jd5ipb10zz0c21ya-1798079304739%E6%9B%BF%E6%8D%A206-%E6%97%A5.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.net/pnswebsite/website2.0/images/1798041600000/e7jd5ipb10zz0c21ya-1798079304739替换06-日.jpg">Original</a>
+
+</details>
 
 <details>
 <summary>

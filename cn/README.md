@@ -1,12 +1,335 @@
 # CN Server — PGR Wallpaper Archive
 
-> Total: 1015 wallpapers
+> Total: 1034 wallpapers
 
 [Back to Main](https://github.com/SilverKnightKMA/pgr-wallpaper-archive)
 
 [View & Filter on GitHub Pages](https://pgr-wallpapers.tungvuthanh.com/?server=cn)
 
 ## Gallery
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/8i6sute7oyj6cj8s0b-1798032336669%E6%9B%BF%E6%8D%A206-%E7%AE%80.jpg" width="200" alt="8i6sute7oyj6cj8s0b-1798032336669替换06-简.jpg" title="8i6sute7oyj6cj8s0b-1798032336669替换06-简.jpg"> <strong>8i6sute7oyj6cj8s0b-1798032336669替换06-简.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 13:25:24
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.50 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/8i6sute7oyj6cj8s0b-1798032336669%E6%9B%BF%E6%8D%A206-%E7%AE%80.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/8i6sute7oyj6cj8s0b-1798032336669替换06-简.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/oku64h1xn6u3o3o1z8-179802027518701.jpg" width="200" alt="oku64h1xn6u3o3o1z8-179802027518701.jpg" title="oku64h1xn6u3o3o1z8-179802027518701.jpg"> <strong>oku64h1xn6u3o3o1z8-179802027518701.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:04:28
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.51 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/oku64h1xn6u3o3o1z8-179802027518701.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/oku64h1xn6u3o3o1z8-179802027518701.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/ivhw6vmp58qhtcm255-179802025692902.jpg" width="200" alt="ivhw6vmp58qhtcm255-179802025692902.jpg" title="ivhw6vmp58qhtcm255-179802025692902.jpg"> <strong>ivhw6vmp58qhtcm255-179802025692902.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:04:07
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.12 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/ivhw6vmp58qhtcm255-179802025692902.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/ivhw6vmp58qhtcm255-179802025692902.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/nrleiah4fvabdz8vwe-179802023769203.jpg" width="200" alt="nrleiah4fvabdz8vwe-179802023769203.jpg" title="nrleiah4fvabdz8vwe-179802023769203.jpg"> <strong>nrleiah4fvabdz8vwe-179802023769203.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:03:49
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.97 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/nrleiah4fvabdz8vwe-179802023769203.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/nrleiah4fvabdz8vwe-179802023769203.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/1ki686kgl6u4aoe5ud-179802022170204.jpg" width="200" alt="1ki686kgl6u4aoe5ud-179802022170204.jpg" title="1ki686kgl6u4aoe5ud-179802022170204.jpg"> <strong>1ki686kgl6u4aoe5ud-179802022170204.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:03:34
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.60 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/1ki686kgl6u4aoe5ud-179802022170204.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/1ki686kgl6u4aoe5ud-179802022170204.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/535vxdar4n7r4pkune-179802020925905.jpg" width="200" alt="535vxdar4n7r4pkune-179802020925905.jpg" title="535vxdar4n7r4pkune-179802020925905.jpg"> <strong>535vxdar4n7r4pkune-179802020925905.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:03:22
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.80 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/535vxdar4n7r4pkune-179802020925905.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/535vxdar4n7r4pkune-179802020925905.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/eo7cqz81tevzc6vw8m-179802019632006.jpg" width="200" alt="eo7cqz81tevzc6vw8m-179802019632006.jpg" title="eo7cqz81tevzc6vw8m-179802019632006.jpg"> <strong>eo7cqz81tevzc6vw8m-179802019632006.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:03:09
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1011.7 KB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/eo7cqz81tevzc6vw8m-179802019632006.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/eo7cqz81tevzc6vw8m-179802019632006.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/4urtgrgsv89bua44tw-179802018367907.jpg" width="200" alt="4urtgrgsv89bua44tw-179802018367907.jpg" title="4urtgrgsv89bua44tw-179802018367907.jpg"> <strong>4urtgrgsv89bua44tw-179802018367907.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:02:55
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.62 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/4urtgrgsv89bua44tw-179802018367907.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/4urtgrgsv89bua44tw-179802018367907.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/3sqdhivwmcoojaz0h3-179802016967308.jpg" width="200" alt="3sqdhivwmcoojaz0h3-179802016967308.jpg" title="3sqdhivwmcoojaz0h3-179802016967308.jpg"> <strong>3sqdhivwmcoojaz0h3-179802016967308.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:02:40
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.32 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/3sqdhivwmcoojaz0h3-179802016967308.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/3sqdhivwmcoojaz0h3-179802016967308.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/0y5dy2is6kw4p0w040-179802015302309.jpg" width="200" alt="0y5dy2is6kw4p0w040-179802015302309.jpg" title="0y5dy2is6kw4p0w040-179802015302309.jpg"> <strong>0y5dy2is6kw4p0w040-179802015302309.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:02:25
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.34 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/0y5dy2is6kw4p0w040-179802015302309.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/0y5dy2is6kw4p0w040-179802015302309.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/ik2orkic38vb1c2lls-179802013916010.jpg" width="200" alt="ik2orkic38vb1c2lls-179802013916010.jpg" title="ik2orkic38vb1c2lls-179802013916010.jpg"> <strong>ik2orkic38vb1c2lls-179802013916010.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:02:12
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.57 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/ik2orkic38vb1c2lls-179802013916010.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/ik2orkic38vb1c2lls-179802013916010.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/sar6slbdmfe0zbnduq-179802012718011.jpg" width="200" alt="sar6slbdmfe0zbnduq-179802012718011.jpg" title="sar6slbdmfe0zbnduq-179802012718011.jpg"> <strong>sar6slbdmfe0zbnduq-179802012718011.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:01:58
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.45 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/sar6slbdmfe0zbnduq-179802012718011.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/sar6slbdmfe0zbnduq-179802012718011.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/xgag5a3x293vqg8ofg-179802011311012.jpg" width="200" alt="xgag5a3x293vqg8ofg-179802011311012.jpg" title="xgag5a3x293vqg8ofg-179802011311012.jpg"> <strong>xgag5a3x293vqg8ofg-179802011311012.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:01:43
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 985.0 KB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/xgag5a3x293vqg8ofg-179802011311012.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/xgag5a3x293vqg8ofg-179802011311012.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/dcx5zzsgnj1mxjjcji-179802008213613.jpg" width="200" alt="dcx5zzsgnj1mxjjcji-179802008213613.jpg" title="dcx5zzsgnj1mxjjcji-179802008213613.jpg"> <strong>dcx5zzsgnj1mxjjcji-179802008213613.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:01:10
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.00 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/dcx5zzsgnj1mxjjcji-179802008213613.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/dcx5zzsgnj1mxjjcji-179802008213613.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/1xhnhe4fgaat9g0gkc-179802006185914.jpg" width="200" alt="1xhnhe4fgaat9g0gkc-179802006185914.jpg" title="1xhnhe4fgaat9g0gkc-179802006185914.jpg"> <strong>1xhnhe4fgaat9g0gkc-179802006185914.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:00:53
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.29 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/1xhnhe4fgaat9g0gkc-179802006185914.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/1xhnhe4fgaat9g0gkc-179802006185914.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/l6i2u0jnp54tikcqsl-179802004754915.jpg" width="200" alt="l6i2u0jnp54tikcqsl-179802004754915.jpg" title="l6i2u0jnp54tikcqsl-179802004754915.jpg"> <strong>l6i2u0jnp54tikcqsl-179802004754915.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:00:39
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 2.28 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/l6i2u0jnp54tikcqsl-179802004754915.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/l6i2u0jnp54tikcqsl-179802004754915.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/e9fmw2z59c1kkls0yf-179802003320816.jpg" width="200" alt="e9fmw2z59c1kkls0yf-179802003320816.jpg" title="e9fmw2z59c1kkls0yf-179802003320816.jpg"> <strong>e9fmw2z59c1kkls0yf-179802003320816.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:00:26
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.05 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/e9fmw2z59c1kkls0yf-179802003320816.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/e9fmw2z59c1kkls0yf-179802003320816.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/tvnnuoq0zr73c6c536-179802001638417.jpg" width="200" alt="tvnnuoq0zr73c6c536-179802001638417.jpg" title="tvnnuoq0zr73c6c536-179802001638417.jpg"> <strong>tvnnuoq0zr73c6c536-179802001638417.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 10:00:09
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 1.94 MB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/tvnnuoq0zr73c6c536-179802001638417.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/tvnnuoq0zr73c6c536-179802001638417.jpg">Original</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://raw.githubusercontent.com/SilverKnightKMA/pgr-wallpaper-archive/preview/previews/mwu58225pbz4r1ls1t-179802000303918.jpg" width="200" alt="mwu58225pbz4r1ls1t-179802000303918.jpg" title="mwu58225pbz4r1ls1t-179802000303918.jpg"> <strong>mwu58225pbz4r1ls1t-179802000303918.jpg</strong>
+</summary>
+
+- **Name:** 游戏壁纸
+- **Published Date:** 2026-12-23 09:59:51
+- **Downloaded Date:** 2026-12-24T05:39:54Z
+- **Category:** 🖥️ Desktop
+- **Resolution:** 1920x1080
+- **Size:** 874.7 KB
+- **Status:** Success
+- **Download Raw:** [Download](https://github.com/SilverKnightKMA/pgr-wallpaper-archive/raw/wallpapers/desktop/mwu58225pbz4r1ls1t-179802000303918.jpg)
+- **Original:** <a href="https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797955200000/mwu58225pbz4r1ls1t-179802000303918.jpg">Original</a>
+
+</details>
 
 <details>
 <summary>
